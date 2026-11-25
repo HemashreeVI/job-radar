@@ -6,6 +6,10 @@ Works on **LinkedIn**, **Naukri** and most **company careers pages** (Greenhouse
 
 <p align="center"><img src="docs/capture.png" width="320" alt="Job Radar popup reading a LinkedIn job: role, company, location, and matching projects SeatLock, RootLens and TriageIQ"> &nbsp; <img src="docs/tracker.png" width="320" alt="Job Radar tracker with three jobs; the Razorpay job is highlighted as follow-up due"></p>
 
+<p align="center"><a href="https://github.com/HemashreeVI/job-radar/releases/latest"><img src="https://img.shields.io/badge/%E2%AC%87_Download-latest_release_(.zip)-2ea44f?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Download the latest release"></a></p>
+
+> **Install in 1 minute:** download the `.zip` from the [latest release](https://github.com/HemashreeVI/job-radar/releases/latest) → unzip it → open `chrome://extensions` → turn on **Developer mode** → **Load unpacked** → pick the unzipped folder.
+
 ## What it does
 
 - **One-click capture:** open a job, click the icon. Role, company and location are filled in for you (and editable).
